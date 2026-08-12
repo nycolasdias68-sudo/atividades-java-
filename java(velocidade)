@@ -1,0 +1,57 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package javaapplication6;
+
+import javax.swing.JOptionPane;
+
+import javax.swing.JOptionPane;
+
+/**
+ *
+ * @author Aluno
+ */
+public class JavaApplication4 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+         
+   int Velocidade;
+   int velocidadePermitida;
+   String placa;
+   String nomedomotorista;
+      
+ 
+     nomedomotorista = 
+  JOptionPane.showInputDialog (
+  "digite seu o mome do motorista: "
+  );
+   
+ placa = JOptionPane.showInputDialog (
+  "digite a placa do motorista: "
+  );
+ Velocidade = Integer.parseInt(
+ JOptionPane.showInputDialog(
+ "Digite a velocidade em que o motorista estava:")
+ );
+   
+    velocidadePermitida= Integer.parseInt(
+ JOptionPane.showInputDialog(
+ "Digite a velocidade permitida")
+   );
+   if (Velocidade<= velocidadePermitida) {
+       JOptionPane.showMessageDialog (null, "NÃO TOMOU MULTA"
+       + "\n\nVelocidade permitida:  "+ velocidadePermitida
+       + "\nVelocidade em que estava: " + Velocidade);
+   }  else {
+               JOptionPane.showMessageDialog (null, "TOMOU MULTA"
+               + "\n\nlimite de velocidade  ultrapassado!!!"
+      + "\n\nVelocidadePermitida: "+velocidadePermitida
+       + "\nVelocidade: " + Velocidade);
+               }
+   }
+   
+    }
